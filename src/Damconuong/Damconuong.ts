@@ -25,10 +25,10 @@ import type { AnyNode } from "domhandler";
 import { loadEncryptedPages } from "./encryptedPageLoader";
 import { DamCoNuongMetadata } from "./model";
 
-const BASE_URL = "https://damconuong.help";
+const BASE_URL = "https://damconuong.cafe";
 
 export const DamconuongInfo: SourceInfo = {
-    version: "1.4",
+    version: "1.5",
     name: "Dâm Cô Nương",
     description: `Extension that pulls content from ${BASE_URL}`,
     author: "Kizias",
